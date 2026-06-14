@@ -1,0 +1,64 @@
+{
+  "items": [
+    {
+      "id": 1,
+      "itemName": "Black Backpack",
+      "category": "Lost",
+      "description": "A black Nike backpack with a laptop sleeve inside. Has a small keychain attached to the zipper.",
+      "location": "Library, 2nd floor study area",
+      "date": "2026-06-01",
+      "contactInfo": "ahmed.khan@university.edu.pk",
+      "status": "Pending"
+    },
+    {
+      "id": 2,
+      "itemName": "Blue Water Bottle",
+      "category": "Found",
+      "description": "Stainless steel blue water bottle with a sticker of a mountain on it.",
+      "location": "Cafeteria, near the seating area",
+      "date": "2026-06-02",
+      "contactInfo": "sara.malik@university.edu.pk",
+      "status": "Pending"
+    },
+    {
+      "id": 3,
+      "itemName": "Student ID Card",
+      "category": "Lost",
+      "description": "University ID card for a CS department student, name partially visible as 'Bilal'.",
+      "location": "Main Auditorium",
+      "date": "2026-06-03",
+      "contactInfo": "0312-3456789",
+      "status": "Claimed"
+    },
+    {
+      "id": 4,
+      "itemName": "Scientific Calculator",
+      "category": "Found",
+      "description": "Casio fx-991 scientific calculator, slightly scratched on the back cover.",
+      "location": "Room 204, Computer Architecture class",
+      "date": "2026-06-04",
+      "contactInfo": "hassan.raza@university.edu.pk",
+      "status": "Pending"
+    },
+    {
+      "id": 5,
+      "itemName": "Umbrella",
+      "category": "Lost",
+      "description": "Foldable grey umbrella with a wooden handle, left near the entrance gate.",
+      "location": "Main Gate, near the security desk",
+      "date": "2026-06-05",
+      "contactInfo": "0345-1239876",
+      "status": "Pending"
+    },
+    {
+      "id": 6,
+      "itemName": "Wired Earphones",
+      "category": "Found",
+      "description": "White wired earphones in a small zip pouch, found tangled near a charging socket.",
+      "location": "Computer Lab 3",
+      "date": "2026-06-06",
+      "contactInfo": "ayesha.tariq@university.edu.pk",
+      "status": "Claimed"
+    }
+  ]
+}

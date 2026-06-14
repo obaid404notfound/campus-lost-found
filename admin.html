@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Campus Lost & Found - Admin</title>
+
+ 
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  
+  <nav class="navbar navbar-expand-lg navbar-dark admin-navbar">
+    <div class="container">
+      <a class="navbar-brand" href="admin.html">
+        Campus Lost & Found
+        <span class="badge bg-danger admin-badge">ADMIN</span>
+      </a>
+      <div class="ms-auto">
+        <a href="index.html" class="btn btn-outline-light btn-sm">Back to User Panel</a>
+      </div>
+    </div>
+  </nav>
+
+  <main class="container my-4">
+
+    <section class="mb-4">
+      <h1 class="h3">Admin Dashboard</h1>
+      <p class="text-muted">Manage all reported items, update their status, or remove them.</p>
+    </section>
+
+    
+    <section class="row mb-4" id="statsSection">
+      <div class="col-6 col-md-3">
+        <div class="card stat-card">
+          <div class="stat-number" id="statTotal">0</div>
+          <div>Total Items</div>
+        </div>
+      </div>
+      <div class="col-6 col-md-3">
+        <div class="card stat-card">
+          <div class="stat-number" id="statLost">0</div>
+          <div>Lost Items</div>
+        </div>
+      </div>
+      <div class="col-6 col-md-3">
+        <div class="card stat-card">
+          <div class="stat-number" id="statFound">0</div>
+          <div>Found Items</div>
+        </div>
+      </div>
+      <div class="col-6 col-md-3">
+        <div class="card stat-card">
+          <div class="stat-number" id="statClaimed">0</div>
+          <div>Claimed Items</div>
+        </div>
+      </div>
+    </section>
+
+    
+    <div id="loadingSpinner" class="spinner-wrapper">
+      <div class="spinner-border text-danger" role="status">
+        <span class="visually-hidden">Loading...</span>
+      </div>
+      <p>Loading items...</p>
+    </div>
+
+    
+    <div id="errorMessage" class="alert alert-danger d-none" role="alert"></div>
+
+    
+    <section class="card mb-4 d-none" id="editSection">
+      <div class="card-body">
+        <h2 class="h5 card-title mb-3">Edit Item</h2>
+        <form id="editForm">
+          <input type="hidden" id="editId">
+
+          <div class="mb-3">
+            <label for="editItemName" class="form-label">Item Name</label>
+            <input type="text" class="form-control" id="editItemName">
+          </div>
+
+          <div class="mb-3">
+            <label for="editStatus" class="form-label">Status</label>
+            <select class="form-select" id="editStatus">
+              <option value="Pending">Pending</option>
+              <option value="Claimed">Claimed</option>
+            </select>
+          </div>
+
+          <button type="submit" class="btn btn-success">Save Changes</button>
+          <button type="button" class="btn btn-secondary" id="cancelEditBtn">Cancel</button>
+        </form>
+      </div>
+    </section>
+
+  
+    <section>
+      <h2 class="h5 mb-3">All Reported Items</h2>
+      <div class="table-responsive">
+        <table class="table table-striped table-bordered align-middle">
+          <thead class="table-dark">
+            <tr>
+              <th>Item Name</th>
+              <th>Category</th>
+              <th>Location</th>
+              <th>Date</th>
+              <th>Contact Info</th>
+              <th>Status</th>
+              <th>Actions</th>
+            </tr>
+          </thead>
+          <tbody id="itemsTableBody"></tbody>
+        </table>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="text-center text-muted py-3">
+    <small>Campus Lost &amp; Found &mdash; Admin Panel</small>
+  </footer>
+
+  <script src="admin.js"></script>
+</body>
+</html>

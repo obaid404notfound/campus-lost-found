@@ -1,0 +1,67 @@
+/* Small custom tweaks on top of Bootstrap 5 */
+
+body {
+  background-color: #f4f6f9;
+}
+
+/* Make the item cards look a bit nicer */
+.item-card {
+  border-left: 4px solid #0d6efd;
+  transition: transform 0.15s ease-in-out;
+}
+
+.item-card:hover {
+  transform: translateY(-2px);
+}
+
+/* Different border color depending on category */
+.item-card.lost {
+  border-left-color: #dc3545;
+}
+
+.item-card.found {
+  border-left-color: #198754;
+}
+
+/* Status badges */
+.status-pending {
+  background-color: #ffc107;
+  color: #212529;
+}
+
+.status-claimed {
+  background-color: #198754;
+}
+
+/* Admin panel theme - dark navbar to look visually distinct */
+.admin-navbar {
+  background-color: #212529 !important;
+}
+
+.admin-badge {
+  font-size: 0.9rem;
+  letter-spacing: 1px;
+}
+
+/* Validation error text */
+.error-text {
+  color: #dc3545;
+  font-size: 0.875rem;
+}
+
+/* Simple spinner wrapper */
+.spinner-wrapper {
+  text-align: center;
+  padding: 30px 0;
+}
+
+/* Stats cards on admin page */
+.stat-card {
+  text-align: center;
+  padding: 15px;
+}
+
+.stat-number {
+  font-size: 2rem;
+  font-weight: bold;
+}
